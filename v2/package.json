@@ -1,0 +1,44 @@
+{
+  "name": "telegram-whatsapp-bridge",
+  "version": "2.0.0",
+  "description": "Sistema de monitoramento Telegram e encaminhamento para WhatsApp usando Baileys",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop telegram-whatsapp-bridge",
+    "pm2:restart": "pm2 restart telegram-whatsapp-bridge",
+    "pm2:reload": "pm2 reload telegram-whatsapp-bridge",
+    "pm2:delete": "pm2 delete telegram-whatsapp-bridge",
+    "pm2:logs": "pm2 logs telegram-whatsapp-bridge",
+    "pm2:logs:error": "pm2 logs telegram-whatsapp-bridge --err",
+    "pm2:monit": "pm2 monit",
+    "pm2:status": "pm2 list"
+  },
+  "keywords": [
+    "telegram",
+    "whatsapp",
+    "bridge",
+    "baileys"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.0",
+    "axios": "^1.6.2",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "input": "^1.0.1",
+    "pino": "^8.19.0",
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "sqlite3": "^5.1.6",
+    "telegram": "^2.19.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
